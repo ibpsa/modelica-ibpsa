@@ -6,9 +6,6 @@ InductiveLoad
 Load
 PartialBaseTwoPort
 PartialConversion
-PartialPV
-PartialPVOriented
-PartialPvBase
 PartialTwoPort
 ResistiveLoad
 Source
