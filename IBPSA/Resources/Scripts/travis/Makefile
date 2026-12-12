@@ -39,9 +39,9 @@ test-verify-files:
 test-dymola:
 	(cd $(ROOT)/IBPSA && \
 	  export PYTHONPATH=$(TRAVIS_BUILD_DIR)/IBPSA/Resources/Python-Sources && \
-	  python3 ../bin/runUnitTests.py --batch --single-package $(PACKAGE) --tool dymola)
+	  python3 ../bin/runUnitTests.py --batch --single-class $(PACKAGE) --tool dymola)
 
 test-openmodelica:
 	(cd $(ROOT)/IBPSA && \
 	  export PYTHONPATH=$(TRAVIS_BUILD_DIR)/IBPSA/Resources/Python-Sources && \
-	  python3 ../bin/runUnitTests.py --batch --single-package $(PACKAGE) --tool openmodelica --skip-verification)
+	  python3 ../bin/runUnitTests.py --batch --single-class $(PACKAGE) --tool openmodelica --skip-verification)
