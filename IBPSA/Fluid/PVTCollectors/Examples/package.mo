@@ -5,7 +5,7 @@ package Examples "Examples demonstrating the use of models in the PVTCollectors 
   annotation(Documentation(info="<html>
 <p>
 This package contains examples demonstrating the use of models in the 
-<a href=\"IBPSA.Fluid.PVTCollectors\"> IBPSA.Fluid.PVTCollectors</a> package.
+<a href=\"modelica://IBPSA.Fluid.PVTCollectors\">IBPSA.Fluid.PVTCollectors</a> package.
 </p>
 </html>"));
 end Examples;

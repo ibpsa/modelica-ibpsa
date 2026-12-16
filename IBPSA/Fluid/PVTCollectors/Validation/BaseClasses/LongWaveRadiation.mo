@@ -26,7 +26,7 @@ model LongWaveRadiation
   Modelica.Blocks.Interfaces.RealInput patm(
     quantity="AtmosphericPressure",
     unit="bar",
-    displayUnit="bar") "Atmospheric pressure [atm]"
+    displayUnit="bar") "Atmospheric pressure [bar]"
     annotation (Placement(transformation(extent={{-140,-20},{-100,20}}),
         iconTransformation(extent={{-140,-20},{-100,20}})));
   Modelica.Blocks.Interfaces.RealInput Edif_h(

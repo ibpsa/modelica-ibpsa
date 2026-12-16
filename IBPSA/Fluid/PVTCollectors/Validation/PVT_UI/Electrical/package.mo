@@ -15,7 +15,7 @@ revisions="<html>
 <li>
 March 11, 2026, by Lone Meertens:<br/>
 Updated thermal formulation from ISO 9806:2013 to ISO 9806:2017 and added
-conversion support.This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1473\">#1473</a>.
+conversion support. This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1473\">#1473</a>.
 </li>
 <li>
 July 7, 2025, by Lone Meertens:<br/>

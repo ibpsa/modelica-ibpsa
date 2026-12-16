@@ -1,6 +1,6 @@
 within IBPSA.Fluid.PVTCollectors.Validation.PVT_UI.Thermal;
 model PVT_UI_Thermal_DayType1
-  "Validation model for an unglazed rear-insulated PVT Collector"
+  "Validation model for an unglazed rear-insulated PVT collector"
   extends Modelica.Icons.Example;
 
   replaceable package Medium = IBPSA.Media.Water constrainedby
@@ -105,7 +105,7 @@ model PVT_UI_Thermal_DayType1
     "Heat loss contribution associated with the a1 and a2 coefficients [W]"
     annotation(Placement(transformation(extent={{19,68},{45,84}})));
   Modelica.Blocks.Sources.RealExpression a3_term(y = pvtCol.heaLosStc.a3_term)
-    "Heat loss contribution associated with the a3 coefficien [W]"
+    "Heat loss contribution associated with the a3 coefficient [W]"
     annotation(Placement(transformation(extent={{19,52},{45,68}})));
   Modelica.Blocks.Sources.RealExpression a4_term(y = pvtCol.heaLosStc.a4_term)
     "Heat loss contribution associated with the a4 coefficient [W]"
@@ -217,6 +217,6 @@ thermal power"),
           horizontalAlignment=TextAlignment.Left,
           textStyle={TextStyle.Bold},
           textString="Simulated thermal power, 
-neglecting c3-, c4-, c6-, c7- and c8-term 
+neglecting a3-, a4-, a6-, a7- and a8-term 
 loss contributions")}));
 end PVT_UI_Thermal_DayType1;

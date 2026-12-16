@@ -88,7 +88,7 @@ This test model uses the <a href=\"modelica://IBPSA.Fluid.PVTCollectors.Data.Unc
 IBPSA.Fluid.PVTCollectors.Data.Uncovered.UI_Validation</a> record.
 However, if you know the brand and model of the PVT collector you plan to simulate or install, 
 it is recommended to use the actual datasheet parameters in a custom 
-<a href=\"IBPSA.Fluid.PVTCollectors.Data.Generic\">
+<a href=\"modelica://IBPSA.Fluid.PVTCollectors.Data.Generic\">
 IBPSA.Fluid.PVTCollectors.Data.Generic</a> record.
 </p>
 </html>",

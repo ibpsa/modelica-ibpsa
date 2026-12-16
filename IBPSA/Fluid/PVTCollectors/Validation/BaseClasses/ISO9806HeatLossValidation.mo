@@ -40,8 +40,7 @@ equation
 
   annotation (
     defaultComponentName="heaLosStcVal",
-    Documentation(info="
-<html>
+    Documentation(info="<html>
 <p>
 Extends from the standard quasi‑dynamic heat‑loss model 
 (<a href=\"modelica://IBPSA.Fluid.PVTCollectors.BaseClasses.ISO9806HeatLoss\">IBPSA.Fluid.PVTCollectors.BaseClasses.ISO9806HeatLoss</a>).  

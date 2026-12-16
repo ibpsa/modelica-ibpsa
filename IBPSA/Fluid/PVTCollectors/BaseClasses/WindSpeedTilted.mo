@@ -4,7 +4,7 @@ model WindSpeedTilted "Calculate wind speed on a tilted surface"
 
   // Parameters
   parameter Modelica.Units.SI.Angle azi(displayUnit="deg")
-    "Surface azimuth (0 for south-facing; -90 degree for east-facing; +90 degree for west facing";
+    "Surface azimuth (0 for south-facing; -90 degree for east-facing; +90 degree for west-facing)";
   parameter Modelica.Units.SI.Angle til(displayUnit="deg")
     "Surface tilt (0 for horizontally mounted collector)";
 
@@ -34,7 +34,7 @@ annotation (
   Documentation(info="<html>
 <p>
 This component computes the wind speed on a tilted surface starting from the horizontal wind speed and orientation.
-The tilted surface is characterised by its tilt and azimuth angles.
+The tilted surface is characterized by its tilt and azimuth angles.
 </p>
 </html>",
 revisions="<html>

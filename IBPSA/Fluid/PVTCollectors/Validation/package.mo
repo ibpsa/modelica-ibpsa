@@ -19,7 +19,7 @@ The validation examples use experimental data from two types of unglazed PVT col
 <p>
 These are implemented in the subpackages <a href=\"modelica://IBPSA.Fluid.PVTCollectors.Validation.PVT_UI\">PVT_UI</a> and <a href=\"modelica://IBPSA.Fluid.PVTCollectors.Validation.PVT_UN\">PVT_UN</a>, respectively.
 The naming convention used in this implementation (<code>PVT_UI</code> and <code>PVT_UN</code>) 
-corresponds to the datasets referred to as respectively <code>PVT1</code> and <code>PVT2</code> 
+corresponds to the datasets referred to, respectively, as <code>PVT1</code> and <code>PVT2</code> 
 in Meertens et al. (2026), where they are described in detail.
 </p>
 
@@ -34,8 +34,8 @@ with measured results.
 <ul>
 <li>
 Meertens, L.; Jansen, J.; Helsen, L. (2026).
-<i><a href='https://doi.org/10.1080/13873954.2026.2717588'>Development and Experimental Validation of an Open-Source Unglazed
-Photovoltaic‑Thermal Collector Modelica Model that only needs
+<i><a href='https://doi.org/10.1080/13873954.2026.2717588'>Development and Experimental Validation of an Open-Source 
+Photovoltaic‑Thermal Collector Modelica Model that Only Needs
 Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical Systems,
 32(1), Article 2717588. DOI: 10.1080/13873954.2026.2717588
 </li>

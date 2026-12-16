@@ -55,7 +55,7 @@ model PVTCollectorValidation
     annotation (Placement(transformation(extent={{-51.5,66},{-32.5,82}})));
   Modelica.Blocks.Sources.RealExpression globIrrTil(y=(meaDat.y[4])) "[W/m2]"
     annotation (Placement(transformation(extent={{-67.5,6},{-48.5,22}})));
-  Modelica.Blocks.Sources.RealExpression winSpe(y=(meaDat.y[10])) "[W/m2]"
+  Modelica.Blocks.Sources.RealExpression winSpe(y=(meaDat.y[10])) "[m/s]"
     annotation (Placement(transformation(extent={{-67.5,28},{-48.5,44}})));
   Modelica.Blocks.Sources.RealExpression HHorIr(y=Modelica.Constants.sigma*(
         meaDat.y[23] + 273.15)^4) "[W/m2]"
@@ -142,7 +142,7 @@ IBPSA.Fluid.PVTCollectors.BaseClasses.ISO9806HeatLoss
 <li>
 Solar (thermal) heat gain: see 
 <a href=\"modelica://IBPSA.Fluid.PVTCollectors.Validation.BaseClasses.ISO9806SolarGainHGloTil\">
-IBPSA.Fluid.PVTCollectors.Validation.PVT_UN.BaseClasses.ISO9806SolarGainHGloTil
+IBPSA.Fluid.PVTCollectors.Validation.BaseClasses.ISO9806SolarGainHGloTil
 </a>
 </li>
 </ul>

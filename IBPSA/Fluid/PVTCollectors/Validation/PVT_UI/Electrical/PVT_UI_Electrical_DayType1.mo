@@ -1,6 +1,6 @@
 within IBPSA.Fluid.PVTCollectors.Validation.PVT_UI.Electrical;
 model PVT_UI_Electrical_DayType1
-  "Validation model for an unglazed rear-insulated PVT Collector"
+  "Validation model for an unglazed rear-insulated PVT collector"
   extends Modelica.Icons.Example;
 
   replaceable package Medium = IBPSA.Media.Water constrainedby

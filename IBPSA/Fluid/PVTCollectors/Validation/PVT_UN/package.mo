@@ -16,10 +16,10 @@ which significantly affect convective heat losses.
 </p>
 <p>
 The full dataset was split into 8 weeks to limit the file size per dataset.
-The validation models allow to change the week via the parameter <code>week</code>.
+The validation models allow the user to change the week via the parameter <code>week</code>.
 The user can also merge the files together into one dataset and 
 change the <code>fileName</code> parameter in the <code>meaDat</code> block
-to simulate the all 58 summer days in one run.
+to simulate all 58 summer days in one run.
 </p>
 <p>
 The package includes two models:
@@ -38,7 +38,7 @@ Validates electrical output using the PVWatts V5 formulation.
 <p>
 Overall, the validation of the <a href=\"modelica://IBPSA.Fluid.PVTCollectors.Validation.PVT_UN\">PVT_UN</a>
 model shows good agreement under operating conditions that are representative
-for unglazed, non-insulated PVT collectors. However, several limitations arise
+of unglazed, non-insulated PVT collectors. However, several limitations arise
 from characteristics of the experimental setup rather than the model itself.
 Because the collector has no rear insulation, heat losses remain high, and the
 circulation pump was operated continuously, even during periods with negative
@@ -86,7 +86,7 @@ revisions="<html>
 <li>
 March 11, 2026, by Lone Meertens:<br/>
 Updated thermal formulation from ISO 9806:2013 to ISO 9806:2017 and added
-conversion support.This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1473\">#1473</a>.
+conversion support. This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1473\">#1473</a>.
 </li>
 <li>
 July 7, 2025, by Lone Meertens:<br/>

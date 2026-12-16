@@ -5,7 +5,7 @@ model ElectricalPVT
   extends IBPSA.Fluid.SolarCollectors.BaseClasses.PartialParameters;
 
   // Parameters
-  parameter Modelica.Units.SI.Irradiance HGloHorNom = 1000 "global horizontal irradiances";
+  parameter Modelica.Units.SI.Irradiance HGloHorNom = 1000 "Nominal global irradiance";
   parameter Modelica.Units.SI.Efficiency eleLosFac = 0.09 "Electrical system loss factor";
   parameter Modelica.Units.SI.Temperature TpvtRef = 298.15 "Reference cell temperature";
   parameter Real beta "Temperature coefficient [1/K]";
@@ -50,7 +50,7 @@ model ElectricalPVT
 
 protected
   // internal variables (not exposed as connectors)
-  Modelica.Units.SI.Temperature temMod "Average cell/module temperature ";
+  Modelica.Units.SI.Temperature temMod "Average cell/module temperature";
   Modelica.Units.SI.Temperature temMea "Average fluid temperature";
   Modelica.Units.SI.Temperature TCel[nSeg];
   Modelica.Units.SI.Temperature TDif[nSeg];
@@ -121,7 +121,7 @@ T<sub>cell,i</sub> = T<sub>m,i</sub> + q<sub>th,i</sub> / U<sub>AbsFluid</sub>
 </p>
 <p>
 The internal heat transfer coefficient <i>UAbsFluid</i> is approximately calculated from datasheet parameters. 
-For the mathematical description and visualisation, see <a href='modelica://IBPSA.Fluid.PVTCollectors.UsersGuide'>IBPSA.Fluid.PVTCollectors.UsersGuide</a>.
+For the mathematical description and visualization, see <a href='modelica://IBPSA.Fluid.PVTCollectors.UsersGuide'>IBPSA.Fluid.PVTCollectors.UsersGuide</a>.
 </p>
 
 <h4>Electrical performance and losses</h4>

@@ -23,7 +23,7 @@ record UN_Jonas2018 =
     final P_nominal=280,
     final beta=-0.00467,
     final etaEl=0.1688)
-  "Parameter set for a uncovered, non-insulated PVT collector (WISC type) based on Jonas et al. (2018)"
+  "Parameter set for an uncovered, non-insulated PVT collector (WISC type) based on Jonas et al. (2018)"
 annotation(
   defaultComponentPrefixes = "parameter",
   defaultComponentName     = "datPVTCol",

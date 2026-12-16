@@ -1,6 +1,6 @@
 within IBPSA.Fluid.PVTCollectors.Validation.PVT_UI.Thermal;
 model PVT_UI_Thermal_DayType3
-  "Validation model for an unglazed rear-insulated PVT Collector"
+  "Validation model for an unglazed rear-insulated PVT collector"
   extends PVT_UI_Thermal_DayType1(pvtTyp="Typ3", T_start=36.70783953 + 273.15);
   annotation (
     Documentation(info="<html>

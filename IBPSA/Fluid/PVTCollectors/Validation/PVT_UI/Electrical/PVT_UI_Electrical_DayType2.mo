@@ -1,6 +1,6 @@
 within IBPSA.Fluid.PVTCollectors.Validation.PVT_UI.Electrical;
 model PVT_UI_Electrical_DayType2
-  "Validation model for an unglazed rear-insulated PVT Collector"
+  "Validation model for an unglazed rear-insulated PVT collector"
   extends PVT_UI_Electrical_DayType1(pvtTyp="Typ2", T_start=24.79173678 + 273.15);
   annotation (Documentation(info="<html>
 <p>

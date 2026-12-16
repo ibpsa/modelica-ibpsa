@@ -75,7 +75,7 @@ Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical S
 32(1), Article 2717588. DOI: 10.1080/13873954.2026.2717588
 </li>
 </ul>
-</html>"),
+</html>",
 revisions="<html>
 <ul>
 <li>
@@ -89,4 +89,4 @@ First implementation PVT model.
 This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1436\">#1436</a>.
 </li>
 </ul>
-</html>");
+</html>"));

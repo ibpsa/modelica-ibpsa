@@ -1,6 +1,6 @@
 within IBPSA.Fluid.PVTCollectors.Validation.PVT_UN;
 model PVT_UN_Electrical
-  "Validation model for an unglazed rear-non-insulated PVT Collector"
+  "Validation model for an unglazed non-insulated PVT collector"
   extends IBPSA.Fluid.PVTCollectors.Validation.PVT_UI.Electrical.PVT_UI_Electrical_DayType1(
     redeclare package Medium =
       IBPSA.Media.Antifreeze.PropyleneGlycolWater(

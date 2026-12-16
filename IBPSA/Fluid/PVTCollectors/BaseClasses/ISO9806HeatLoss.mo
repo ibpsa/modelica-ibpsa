@@ -121,7 +121,7 @@ higher-order radiation loss coefficient (W/m²·K⁴)
 </li>
 <li>
 <i>u<sub>r</sub></i>:
-wind speed normal to the collector plane
+wind speed parallel to the collector plane
 </li>
 <li>
 <i>E<sub>L</sub></i>:
@@ -157,11 +157,11 @@ to match the ISO&nbsp;9806:2017
 formulation.
 </p>
 <h4>References</h4>
-<p>
+<ul>
 <li>
 ISO 9806:2017. <i><a href='https://www.iso.org/standard/67978.html'>Solar thermal collectors — Test methods</a></i>. ISO.
 </li>
-</p>
+</ul>
 </html>",
 revisions="<html>
 <ul>

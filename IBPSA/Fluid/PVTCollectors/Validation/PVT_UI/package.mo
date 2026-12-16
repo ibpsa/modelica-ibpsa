@@ -26,8 +26,10 @@ The validation includes four representative day types:
 <b>Day Type 4:</b> Clear sky, high temperature difference 
 </li>
 </ul>
-With the temperature difference refering to the difference between the fluid 
+<p>
+The temperature difference refers to the difference between the fluid 
 temperature and the ambient temperature.
+</p>
 <p>
 The validation of <a href=\"modelica://IBPSA.Fluid.PVTCollectors.Validation.PVT_UI\">
 PVT_UI</a> is organized into two subpackages:
@@ -88,7 +90,7 @@ revisions="<html>
 <li>
 March 11, 2026, by Lone Meertens:<br/>
 Updated thermal formulation from ISO 9806:2013 to ISO 9806:2017 and added
-conversion support.This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1473\">#1473</a>.
+conversion support. This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1473\">#1473</a>.
 </li>
 <li>
 July 7, 2025, by Lone Meertens:<br/>

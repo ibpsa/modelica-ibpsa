@@ -21,7 +21,7 @@ model PVTCollector
   Modelica.Blocks.Interfaces.RealOutput Pel "Total electrical power output [W]"
     annotation (Placement(transformation(extent={{100,-60},{120,-40}}),
         iconTransformation(extent={{100,-60},{120,-40}})));
-  Modelica.Blocks.Interfaces.RealOutput Qth "Total thermal power output[W]"
+  Modelica.Blocks.Interfaces.RealOutput Qth "Total thermal power output [W]"
     annotation (Placement(transformation(extent={{100,-100},{120,-80}}),
         iconTransformation(extent={{100,-100},{120,-80}})));
 
@@ -200,7 +200,7 @@ IBPSA.Fluid.SolarCollectors.BaseClasses.EN12975SolarGain
 </ul>
 <h4>Implementation Notes</h4>
 <p>
-This model supports PVT collectors, discretised into segments to capture temperature gradients. 
+This model supports PVT collectors, discretized into segments to capture temperature gradients. 
 It is compatible with dynamic simulations where irradiance and fluid temperatures vary over time.
 </p>
 </html>",

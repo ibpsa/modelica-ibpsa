@@ -101,7 +101,7 @@ datasheet values.
  src=\"modelica://IBPSA/Resources/Images/Fluid/PVTCollectors/Tcell_coupling.png\" width=\"500\"/>
 </p>
 <p style=\"text-align:center; font-style:italic; font-size:90%;\">
-Figure 1: Equivalent thermal network between temperatuur node and cell node interlinked by <i>UAbsFluid</i> (Meertens et al., 2026).
+Figure 1: Equivalent thermal network between the fluid temperature node and the cell node interlinked by <i>UAbsFluid</i> (Meertens et al., 2026).
 </p>
 
 <h4>References</h4>

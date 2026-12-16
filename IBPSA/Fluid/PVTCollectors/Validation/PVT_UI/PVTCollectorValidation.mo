@@ -189,7 +189,7 @@ IBPSA.Fluid.SolarCollectors.BaseClasses.EN12975SolarGain
 <li>
 Long-wave radiation (derived due to faulty measurements): 
 <a href=\"modelica://IBPSA.Fluid.PVTCollectors.Validation.BaseClasses.LongWaveRadiation\">
-IBPSA.Fluid.PVTCollectors.Validation.PVT_UI.BaseClasses.LongWaveRadiation
+IBPSA.Fluid.PVTCollectors.Validation.BaseClasses.LongWaveRadiation
 </a>
 </li>
 </ul>

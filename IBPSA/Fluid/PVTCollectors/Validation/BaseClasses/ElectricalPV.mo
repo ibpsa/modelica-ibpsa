@@ -2,9 +2,9 @@ within IBPSA.Fluid.PVTCollectors.Validation.BaseClasses;
 model ElectricalPV
   "Model for PV panels using PV-oriented cell-temperature equations"
 
-  parameter Modelica.Units.SI.Irradiance G_STC=1000 "Irradiance at Standard Conditions (usualy 1000 W/m2)"
+  parameter Modelica.Units.SI.Irradiance G_STC=1000 "Irradiance at Standard Conditions (usually 1000 W/m2)"
     annotation (Dialog(group="Characteristics of the photovoltaic panel"));
-  parameter Modelica.Units.SI.Power P_STC=370 "Power of one photovoltaic panel at Standard Conditions, usualy equal to power at Maximum Power Point (MPP)"
+  parameter Modelica.Units.SI.Power P_STC=370 "Power of one photovoltaic panel at Standard Conditions, usually equal to power at Maximum Power Point (MPP)"
     annotation (Dialog(group="Characteristics of the photovoltaic panel"));
   parameter Modelica.Units.SI.LinearTemperatureCoefficient beta=-0.0037 "Temperature coefficient of the photovoltaic panel(s)"
     annotation (Dialog(group="Characteristics of the photovoltaic panel"));
@@ -154,7 +154,7 @@ This submodel is used to demonstrate the bias introduced when applying
 PV-only cell‑temperature equations to PVT collectors. Because unglazed
 PVT collectors actively extract heat, their cell temperatures are typically
 lower than those predicted by PV-based formulations, which results in overpredicting 
-the PV cell temperature and underpedicting the electrical ouput of the PVT collector.
+the PV cell temperature and underpredicting the electrical output of the PVT collector.
 </p>
 <h4>References</h4>
 <ul>
