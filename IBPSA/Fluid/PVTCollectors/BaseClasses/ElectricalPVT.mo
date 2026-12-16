@@ -5,7 +5,7 @@ model ElectricalPVT
   extends IBPSA.Fluid.SolarCollectors.BaseClasses.PartialParameters;
 
   // Parameters
-  parameter Modelica.Units.SI.Irradiance HGloHorNom = 1000 "Nominal global irradiance";
+  parameter Modelica.Units.SI.Irradiance HGloHorNom = 1000 "Nominal global horizontal irradiance";
   parameter Modelica.Units.SI.Efficiency eleLosFac = 0.09 "Electrical system loss factor";
   parameter Modelica.Units.SI.Temperature TpvtRef = 298.15 "Reference cell temperature";
   parameter Real beta "Temperature coefficient [1/K]";
