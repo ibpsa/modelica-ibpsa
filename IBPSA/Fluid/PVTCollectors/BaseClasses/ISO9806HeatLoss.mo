@@ -51,7 +51,7 @@ Documentation(info="<html>
 <p>
 This component computes the heat loss from a solar thermal or PVT collector
 according to ISO&nbsp;9806:2017. It builds on the structure of the
-<a href='modelica://IBPSA.Fluid.SolarCollectors.BaseClasses.EN12975HeatLoss'>
+<a href=\"modelica://IBPSA.Fluid.SolarCollectors.BaseClasses.EN12975HeatLoss\">
 IBPSA.Fluid.SolarCollectors.BaseClasses.EN12975HeatLoss</a> model, but extends 
 it with the wind‑ and long‑wave irradiance‑dependent loss mechanisms defined in
 ISO&nbsp;9806:2017.
@@ -86,6 +86,7 @@ a<sub>1</sub> · ΔT<sub>i</sub>
 </p>
 <p>
 where:
+</p>
 <ul>
 <li>
 <i>ΔT<sub>i</sub> = T<sub>m,i</sub> − T<sub>a</sub></i>:
@@ -140,7 +141,6 @@ ambient air temperature
 Stefan–Boltzmann constant (<i>5.67×10⁻⁸</i> W/m²·K⁴)
 </li>
 </ul>
-</p>
 <p>
 This model captures additional wind- and long‑wave irradiance‑dependent heat‑loss 
 mechanisms defined in ISO&nbsp;9806:2017, allowing the collector performance to 
@@ -150,7 +150,7 @@ only the EN&nbsp;12975 a<sub>1</sub> and a<sub>2</sub> terms.
 <h4>Implementation Notes</h4>
 <p>
 The heat-loss block inherits from 
-<a href='modelica://IBPSA.Fluid.SolarCollectors.BaseClasses.EN12975HeatLoss'>
+<a href=\"modelica://IBPSA.Fluid.SolarCollectors.BaseClasses.EN12975HeatLoss\">
 IBPSA.Fluid.SolarCollectors.BaseClasses.EN12975HeatLoss</a> to reuse its interface 
 and segment-wise structure. Only the heat‑loss equations and parameters are replaced 
 to match the ISO&nbsp;9806:2017
@@ -159,7 +159,7 @@ formulation.
 <h4>References</h4>
 <ul>
 <li>
-ISO 9806:2017. <i><a href='https://www.iso.org/standard/67978.html'>Solar thermal collectors — Test methods</a></i>. ISO.
+ISO 9806:2017. <i><a href=\"https://www.iso.org/standard/67978.html\">Solar thermal collectors — Test methods</a></i>. ISO.
 </li>
 </ul>
 </html>",

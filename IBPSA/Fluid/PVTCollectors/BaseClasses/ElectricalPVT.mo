@@ -74,8 +74,10 @@ annotation (
   defaultComponentName="eleGen",
   Documentation(info="<html>
 <p>
-This component computes the electrical power output of a photovoltaic-thermal (PVT) collector using the PVWatts v5 methodology (Dobos, 2014), adapted for PVT systems.
-It is part of a validated, open-source Modelica implementation that relies solely on manufacturer datasheet parameters, as described in Meertens et al. (2026).
+This component computes the electrical power output of a photovoltaic-thermal (PVT) collector
+using the PVWatts v5 methodology (Dobos, 2014), adapted for PVT systems.
+It is part of a validated, open-source Modelica implementation that relies solely on
+manufacturer datasheet parameters, as described in Meertens et al. (2026).
 </p>
 <p>
 The model calculates the electrical output for each segment <i>i ∈ {1, ..., n<sub>seg</sub>}</i> as:
@@ -86,6 +88,7 @@ P<sub>el,i</sub> = (A<sub>c</sub> / n<sub>seg</sub>) &#183; (P<sub>nom</sub> / A
 </p>
 <p>
 where:
+</p>
 <ul>
 <li>
 <i>&Delta;T<sub>i</sub> = T<sub>cell,i</sub> - T<sub>ref</sub></i>: temperature difference between PV cell and reference temperature
@@ -112,7 +115,6 @@ where:
 <i>eleLosFac</i>: lumped system loss factor
 </li>
 </ul>
-</p>
 <p>
 The PV cell temperature is estimated from the fluid temperature and thermal power density using:
 </p>
@@ -121,7 +123,8 @@ T<sub>cell,i</sub> = T<sub>m,i</sub> + q<sub>th,i</sub> / U<sub>AbsFluid</sub>
 </p>
 <p>
 The internal heat transfer coefficient <i>UAbsFluid</i> is approximately calculated from datasheet parameters. 
-For the mathematical description and visualization, see <a href='modelica://IBPSA.Fluid.PVTCollectors.UsersGuide'>IBPSA.Fluid.PVTCollectors.UsersGuide</a>.
+For the mathematical description and visualization, see
+<a href=\"modelica://IBPSA.Fluid.PVTCollectors.UsersGuide\">IBPSA.Fluid.PVTCollectors.UsersGuide</a>.
 </p>
 
 <h4>Electrical performance and losses</h4>
@@ -129,7 +132,7 @@ For the mathematical description and visualization, see <a href='modelica://IBPS
 The electrical submodel includes an overall system loss factor <code>eleLosFac</code>. 
 PVWatts reports a total electrical power loss of 14%, resulting from the following mechanisms:
 </p>
-<table border=\"1\" cellpadding=\"4\">
+<table summary=\"summary\" border=\"1\" cellpadding=\"4\">
 <tr>
 <th style=\"text-align:left;\">Electrical power loss mechanism</th>
 <th style=\"text-align:center;\">Default value</th>
@@ -188,11 +191,11 @@ It is compatible with the thermal model based on ISO 9806:2017 and is suitable f
 <h4>References</h4>
 <ul>
 <li>
-Dobos, A. P. (2014). <i><a href='https://docs.nrel.gov/docs/fy14osti/62641.pdf'>PVWatts Version 5 Manual</a></i>. NREL/TP-6A20-62641
+Dobos, A. P. (2014). <i><a href=\"https://docs.nrel.gov/docs/fy14osti/62641.pdf\">PVWatts Version 5 Manual</a></i>. NREL/TP-6A20-62641
 </li>
 <li>
 Meertens, L.; Jansen, J.; Helsen, L. (2026).
-<i><a href='https://doi.org/10.1080/13873954.2026.2717588'>Development and Experimental Validation of an Open-Source 
+<i><a href=\"https://doi.org/10.1080/13873954.2026.2717588\">Development and Experimental Validation of an Open-Source 
 Photovoltaic‑Thermal Collector Modelica Model that Only Needs
 Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical Systems,
 32(1), Article 2717588. DOI: 10.1080/13873954.2026.2717588

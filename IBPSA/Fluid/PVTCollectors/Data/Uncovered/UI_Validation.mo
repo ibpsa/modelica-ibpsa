@@ -49,7 +49,7 @@ which can be found in the
 <h4>References</h4>
 <ul>
 <li>
-ISO 9806:2017. <i><a href='https://www.iso.org/standard/67978.html'>Solar thermal collectors — Test methods</a></i>. ISO.
+ISO 9806:2017. <i><a href=\"https://www.iso.org/standard/67978.html\">Solar thermal collectors — Test methods</a></i>. ISO.
 </li>
 <li>
 IEA SHC Task 60 (2018). <i>PVT Systems: Application of PVT Collectors and New Solutions in HVAC Systems</i>.
@@ -57,7 +57,7 @@ IEA SHC Task 60 (2018). <i>PVT Systems: Application of PVT Collectors and New So
 </li>
 <li>
 Meertens, L.; Jansen, J.; Helsen, L. (2026).
-<i><a href='https://doi.org/10.1080/13873954.2026.2717588'>Development and Experimental Validation of an Open-Source 
+<i><a href=\"https://doi.org/10.1080/13873954.2026.2717588\">Development and Experimental Validation of an Open-Source 
 Photovoltaic‑Thermal Collector Modelica Model that Only Needs
 Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical Systems,
 32(1), Article 2717588. DOI: 10.1080/13873954.2026.2717588

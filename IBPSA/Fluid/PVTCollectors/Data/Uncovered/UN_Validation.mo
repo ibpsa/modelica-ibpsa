@@ -50,26 +50,26 @@ Solar Keymark Licence No. 11‑7S2354 P</a>. </li>
 <h4>References</h4>
 <ul>
 <li>
-Veynandt, François, Franz Inschlag, et al. <i><a href='https://doi.org/10.1016/j.dib.2023.109417'>
+Veynandt, François, Franz Inschlag, et al. <i><a href=\"https://doi.org/10.1016/j.dib.2023.109417\">
 Measurement data from real operation of a hybrid photovoltaic‑thermal solar collectors, used for the development of a data‑driven model</a></i>. 
 Data in Brief 49 (2023): 109417. DOI: 10.1016/j.dib.2023.109417
 </li>
 <li>
-Veynandt, François, Peter Klanatsky, et al. <i><a href='https://doi.org/10.1016/j.enbuild.2023.113277'>
+Veynandt, François, Peter Klanatsky, et al. <i><a href=\"https://doi.org/10.1016/j.enbuild.2023.113277\">
 Hybrid photovoltaic‑thermal solar collector modelling with parameter identification using operation data</a></i>. 
 Energy and Buildings. 295 (2023): 113277. DOI: 10.1016/j.enbuild.2023.113277
 </li>
 <li>
 Solar Keymark Network (2019). 
-<i><a href='https://solarheateurope.eu/wp-content/uploads/2019/10/SKN-N0474R0_Thermal-performance-parameter-conversion-to-the-ISO9806-2017.pdf'>
+<i><a href=\"https://solarheateurope.eu/wp-content/uploads/2019/10/SKN-N0474R0_Thermal-performance-parameter-conversion-to-the-ISO9806-2017.pdf\">
 Thermal performance parameter conversion to the ISO 9806‑2017 quasi‑dynamic method</a></i>. SKN‑N0474R0
 </li>
 <li>
-ISO 9806:2017. <i><a href='https://www.iso.org/standard/67978.html'>Solar thermal collectors — Test methods</a></i>. ISO.
+ISO 9806:2017. <i><a href=\"https://www.iso.org/standard/67978.html\">Solar thermal collectors — Test methods</a></i>. ISO.
 </li>
 <li>
 Meertens, L.; Jansen, J.; Helsen, L. (2026).
-<i><a href='https://doi.org/10.1080/13873954.2026.2717588'>Development and Experimental Validation of an Open-Source 
+<i><a href=\"https://doi.org/10.1080/13873954.2026.2717588\">Development and Experimental Validation of an Open-Source 
 Photovoltaic‑Thermal Collector Modelica Model that Only Needs
 Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical Systems,
 32(1), Article 2717588. DOI: 10.1080/13873954.2026.2717588

@@ -67,7 +67,7 @@ the approximate formula is:
 </p>
 <div style='display:flex; align-items:center; justify-content:center;'>
 <div style='padding-right:8px;'><i>U<sub>AbsFluid</sub> = </i></div>
-<table style='border-collapse:collapse; text-align:center;'>
+<table summary=\"summary\" style='border-collapse:collapse; text-align:center;'>
 <tr>
 <td style='padding:4px;'>
 <i>(&tau;&#183;&alpha;)<sub>eff</sub> – &eta;<sub>0,el</sub> &#183; (a<sub>1</sub> + a<sub>3</sub>&#183;u<sub>r</sub>)</i>
@@ -107,30 +107,30 @@ Figure 1: Equivalent thermal network between the fluid temperature node and the 
 <h4>References</h4>
 <ul>
 <li>
-ISO 9806:2017. <i><a href='https://www.iso.org/standard/67978.html'>Solar thermal collectors — Test methods</a></i>. ISO.
+ISO 9806:2017. <i><a href=\"https://www.iso.org/standard/67978.html\">Solar thermal collectors — Test methods</a></i>. ISO.
 </li>
 <li>
-SKN-N0474R0. <i><a href='https://solarheateurope.eu/wp-content/uploads/2019/10/SKN-N0474R0_Thermal-performance-parameter-conversion-to-the-ISO9806-2017.pdf'>
+SKN-N0474R0. <i><a href=\"https://solarheateurope.eu/wp-content/uploads/2019/10/SKN-N0474R0_Thermal-performance-parameter-conversion-to-the-ISO9806-2017.pdf\">
 Thermal Performance Parameter Conversion to ISO 9806-2017</a></i>. Solar Heat Europe, 2019.
 </li>
 <li>
 Stegmann, M.; Bertram, E.; Rockendorf, G.; Janßen, S. (2011). 
-<i><a href='https://proceedings.ises.org/conference/swc2011/papers/swc2011-0221-Stegmann.pdf'>
+<i><a href=\"https://proceedings.ises.org/conference/swc2011/papers/swc2011-0221-Stegmann.pdf\">
 Model of an Unglazed Photovoltaic Thermal Collector Based on Standard Test Procedures</a></i>. 
 ISES Solar World Congress proceedings. DOI: 10.18086/swc.2011.19.30
 </li>
 <li>
-Lämmle, M. (2018). <i><a href='https://freidok.uni-freiburg.de/files/16446/_kjSuAarLmHmjl3z/diss_laemmle.pdf'>
+Lämmle, M. (2018). <i><a href=\"https://freidok.uni-freiburg.de/files/16446/_kjSuAarLmHmjl3z/diss_laemmle.pdf\">
 Thermal management of PVT collectors: development and modelling of highly efficient glazed, 
 flat plate PVT collectors with low emissivity coatings and overheating protection</a></i>. 
 PhD thesis, University of Freiburg. DOI: 10.6094/UNIFR/16446
 </li>
 <li>
-Dobos, A. P. (2014). <i><a href='https://docs.nrel.gov/docs/fy14osti/62641.pdf'>PVWatts Version 5 Manual</a></i>. NREL/TP-6A20-62641
+Dobos, A. P. (2014). <i><a href=\"https://docs.nrel.gov/docs/fy14osti/62641.pdf\">PVWatts Version 5 Manual</a></i>. NREL/TP-6A20-62641
 </li>
 <li>
 Meertens, L.; Jansen, J.; Helsen, L. (2026).
-<i><a href='https://doi.org/10.1080/13873954.2026.2717588'>Development and Experimental Validation of an Open-Source 
+<i><a href=\"https://doi.org/10.1080/13873954.2026.2717588\">Development and Experimental Validation of an Open-Source 
 Photovoltaic‑Thermal Collector Modelica Model that Only Needs
 Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical Systems,
 32(1), Article 2717588. DOI: 10.1080/13873954.2026.2717588
@@ -138,7 +138,7 @@ Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical S
 <li>
 Meertens, L., Jansen, J., Helsen, L. (2025).
 <i>Development and Experimental Validation of an Unglazed Photovoltaic-Thermal Collector Modelica Model that only needs Datasheet Parameters</i>,
-submitted to the 16th International Modelica & FMI Conference, Lucerne, Switzerland, Sep 8–10, 2025.
+submitted to the 16th International Modelica &amp; FMI Conference, Lucerne, Switzerland, Sep 8–10, 2025.
 </li>
 </ul>
 </html>"));

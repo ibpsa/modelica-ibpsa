@@ -88,7 +88,7 @@ Journal of Applied Meteorology, 1981.
 </li>
 <li>
 Meertens, L.; Jansen, J.; Helsen, L. (2026).
-<i><a href='https://doi.org/10.1080/13873954.2026.2717588'>Development and Experimental Validation of an Open-Source 
+<i><a href=\"https://doi.org/10.1080/13873954.2026.2717588\">Development and Experimental Validation of an Open-Source 
 Photovoltaic‑Thermal Collector Modelica Model that Only Needs
 Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical Systems,
 32(1), Article 2717588. DOI: 10.1080/13873954.2026.2717588

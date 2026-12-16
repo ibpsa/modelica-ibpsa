@@ -9,6 +9,7 @@ for photovoltaic–thermal (PVT) collectors. All parameters are openly available
 from datasheets and certificates. Thermal performance data, structured according
 to the ISO 9806:2017 quasi-dynamic test method, can be found in rating databases
 such as:
+</p>
 <ul>
 <li>
 <a href=\"https://solar-rating.org/\">Solar Rating and Certification Corporation (SRCC)</a>
@@ -20,6 +21,7 @@ such as:
 <a href=\"https://www.spftesting.info/\">SPF Testing</a>
 </li>
 </ul>
+<p>
 Electrical performance parameters and system loss factors are typically
 published in the commercial PV module datasheet provided by the manufacturer.
 </p>
@@ -59,5 +61,4 @@ The conversion is implemented in an easy‑to‑use Excel file located at:
 <span style=\"font-family:monospace;\">IBPSA.Resources.Data.Fluid.PVTCollectors</span>.
 </p>
 </html>"));
-
 end Data;

@@ -38,7 +38,7 @@ Record containing both thermal and electrical performance parameters for PVT
 collectors. Thermal parameters follow the ISO&nbsp;9806:2017 quasi‑dynamic
 procedure and apply to both covered and uncovered designs. Note that the
 ISO&nbsp;9806 coefficient <code>a<sub>5</sub></code> is not included here because this
-record extends from <a href='modelica://IBPSA.Fluid.SolarCollectors.Data.BaseClasses.Generic'>
+record extends from <a href=\"modelica://IBPSA.Fluid.SolarCollectors.Data.BaseClasses.Generic\">
 IBPSA.Fluid.SolarCollectors.Data.BaseClasses.Generic</a>, which defines heat‑capacity
 handling at the collector level. As a result, <code>a<sub>5</sub></code> (thermal
 capacitance) must be specified directly in the collector model as a
@@ -55,7 +55,7 @@ IEA SHC (2018). Task 60. PVT Systems: Application of PVT Collectors and New Solu
 International Energy Agency Solar Heating and Cooling Programme.
 </li>
 <li>
-ISO 9806:2017. <i><a href='https://www.iso.org/standard/67978.html'>Solar thermal collectors — Test methods</a></i>. ISO.
+ISO 9806:2017. <i><a href=\"https://www.iso.org/standard/67978.html\">Solar thermal collectors — Test methods</a></i>. ISO.
 </li>
 </ul>
 </html>",

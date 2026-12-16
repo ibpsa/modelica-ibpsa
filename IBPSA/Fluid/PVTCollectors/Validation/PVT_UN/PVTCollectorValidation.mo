@@ -151,7 +151,7 @@ IBPSA.Fluid.PVTCollectors.Validation.BaseClasses.ISO9806SolarGainHGloTil
 <p> 
 This validation model exclusively relies on measurement data provided by the 
 CombiTimeTable <code>meaDat</code>. However, because it extends  
-<a href='modelica://IBPSA.Fluid.SolarCollectors.BaseClasses.PartialSolarCollector'>
+<a href=\"modelica://IBPSA.Fluid.SolarCollectors.BaseClasses.PartialSolarCollector\">
 IBPSA.Fluid.SolarCollectors.BaseClasses.PartialSolarCollector</a> and to limit 
 the number of extra components, the weather reader <code>IBPSA.BoundaryConditions.WeatherData.ReaderTMY3</code> 
 remains instantiated and connected to the inherited <code>weaBus</code>. The 
@@ -170,14 +170,14 @@ and wind speed vary over time.
 <h4>References</h4>
 <ul>
 <li>
-Dobos, A. P. (2014). <i><a href='https://docs.nrel.gov/docs/fy14osti/62641.pdf'>PVWatts Version 5 Manual</a></i>. NREL/TP-6A20-62641
+Dobos, A. P. (2014). <i><a href=\"https://docs.nrel.gov/docs/fy14osti/62641.pdf\">PVWatts Version 5 Manual</a></i>. NREL/TP-6A20-62641
 </li>
 <li>
-ISO 9806:2017. <i><a href='https://www.iso.org/standard/67978.html'>Solar thermal collectors — Test methods</a></i>. ISO.
+ISO 9806:2017. <i><a href=\"https://www.iso.org/standard/67978.html\">Solar thermal collectors — Test methods</a></i>. ISO.
 </li>
 <li>
 Meertens, L.; Jansen, J.; Helsen, L. (2026).
-<i><a href='https://doi.org/10.1080/13873954.2026.2717588'>Development and Experimental Validation of an Open-Source 
+<i><a href=\"https://doi.org/10.1080/13873954.2026.2717588\">Development and Experimental Validation of an Open-Source 
 Photovoltaic‑Thermal Collector Modelica Model that Only Needs
 Datasheet Parameters</a></i>. Mathematical and Computer Modelling of Dynamical Systems,
 32(1), Article 2717588. DOI: 10.1080/13873954.2026.2717588
