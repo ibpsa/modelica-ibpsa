@@ -91,7 +91,7 @@ Use the following HTML patterns. Remember: all `"` inside the Modelica annotatio
 <tr><td valign=\"top\">IBPSA.Fluid.Example.MyModel
     </td>
     <td valign=\"top\">Description of the change.<br/>
-                       This is for <a href=\"https://github.com/lbl-srg/modelica-buildings/issues/NNNN\">IBPSA, #NNNN</a>.
+                       This is for <a href=\"https://github.com/ibpsa/modelica-ibpsa/issues/NNNN\">IBPSA, #NNNN</a>.
     </td>
 </tr>
 ```
@@ -103,20 +103,20 @@ Use the following HTML patterns. Remember: all `"` inside the Modelica annotatio
                        IBPSA.Fluid.Example.ModelC
     </td>
     <td valign=\"top\">Description of the change.<br/>
-                       This is for <a href=\"https://github.com/lbl-srg/modelica-buildings/issues/NNNN\">IBPSA, #NNNN</a>.
+                       This is for <a href=\"https://github.com/ibpsa/modelica-ibpsa/issues/NNNN\">IBPSA, #NNNN</a>.
     </td>
 </tr>
 ```
 
 **IBPSA issue link format:**
 ```
-This is for <a href=\"https://github.com/lbl-srg/modelica-buildings/issues/NNNN\">IBPSA, #NNNN</a>.
+This is for <a href=\"https://github.com/ibpsa/modelica-ibpsa/issues/NNNN\">IBPSA, #NNNN</a>.
 ```
 
 **IBPSA PR link format:**
 Prefer to link to the issue rather than the PR, if both exist. If only a PR exists, use:
 ```
-This is for <a href=\"https://github.com/lbl-srg/modelica-buildings/pull/NNNN\">IBPSA, #NNNN</a>.
+This is for <a href=\"https://github.com/ibpsa/modelica-ibpsa/pull/NNNN\">IBPSA, #NNNN</a>.
 
 If no issue reference was given, omit the `<br/>` and the issue link sentence entirely.
 
