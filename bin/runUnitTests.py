@@ -173,11 +173,6 @@ if __name__ == '__main__':
                                  os.path.join(os.path.abspath('.'),
                                               "Resources", "Library", "linux64"))
 
-    # The path to buildingspy must be added to sys.path to work on Linux.
-    # If only added to os.environ, the Python interpreter won't find buildingspy
-    sys.path.append(os.path.join(
-        os.path.abspath('.'), "..", "..", "BuildingsPy"))
-
     # Parse the arguments
     args = parser.parse_args()
 
