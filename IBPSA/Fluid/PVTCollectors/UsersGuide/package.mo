@@ -100,7 +100,7 @@ datasheet values.
 <img alt=\"Two-node, one-capacitance thermal network for PVT collectors (ISO 9806: dashed lines; extension: solid lines).\" 
  src=\"modelica://IBPSA/Resources/Images/Fluid/PVTCollectors/Tcell_coupling.png\" width=\"500\"/>
 </p>
-<p style=\"text-align:center; font-style:italic; font-size:90%;\">
+<p style=\"text-align:center;\">
 Figure 1: Equivalent thermal network between the fluid temperature node and the cell node interlinked by <i>UAbsFluid</i> (Meertens et al., 2026).
 </p>
 
