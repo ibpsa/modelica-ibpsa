@@ -193,8 +193,7 @@ __Dymola_Commands(file="modelica://IBPSA/Resources/Scripts/Dymola/Fluid/PVTColle
       StartTime=18872521.2,
       StopTime=18908900.2,
       Interval=60,
-      Tolerance=1e-06,
-      __Dymola_Algorithm="Cvode"),
+      Tolerance=1e-06),
     Diagram(graphics={
         Rectangle(extent={{6,96},{92,34}},    lineColor={28,108,200}),
         Text(

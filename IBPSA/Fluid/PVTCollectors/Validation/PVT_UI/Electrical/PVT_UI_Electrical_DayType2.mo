@@ -28,9 +28,8 @@ This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1436\">#1436</a
 __Dymola_Commands(file="modelica://IBPSA/Resources/Scripts/Dymola/Fluid/PVTCollectors/Validation/PVT_UI/Electrical/PVT_UI_Electrical_DayType2.mos"
         "Simulate and plot"),
  experiment(
-      StartTime=17228880,
+      StartTime=17228280,
       StopTime=17270040.0,
       Interval=60,
-      Tolerance=1e-06,
-      __Dymola_Algorithm="Cvode"));
+      Tolerance=1e-06));
 end PVT_UI_Electrical_DayType2;

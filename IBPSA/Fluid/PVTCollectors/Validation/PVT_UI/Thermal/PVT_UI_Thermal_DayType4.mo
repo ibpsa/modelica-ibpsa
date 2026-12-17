@@ -29,9 +29,8 @@ This is for <a href=\"https://github.com/open-ideas/IDEAS/issues/1436\">#1436</a
 __Dymola_Commands(file="modelica://IBPSA/Resources/Scripts/Dymola/Fluid/PVTCollectors/Validation/PVT_UI/Thermal/PVT_UI_Thermal_DayType4.mos"
         "Simulate and plot"),
  experiment(
-      StartTime=17837640,
+      StartTime=17837040,
       StopTime=17872560.0,
       Interval=60,
-      Tolerance=1e-06,
-      __Dymola_Algorithm="Cvode"));
+      Tolerance=1e-06));
 end PVT_UI_Thermal_DayType4;
