@@ -41,13 +41,18 @@ algorithm
   // Rb and Ra
   Rb_multipole := 1./(1./RDelta[1,1] + 1./RDelta[2,2] + 1./RDelta[3,3] + 1./RDelta[4,4]);
   Rb_internal := if use_Rb then Rb else Rb_multipole;
+
+  // Resistance between down pipes 1,3 and up pipes 2,4 at zero net heat flow, see
+  // Claesson and Hellstrom (2011), Eq. (47);
+  // terms in R[1,3], R[1,4], R[2,3], R[2,4] cancel by symmetry
+
   // The short-circuit resistance in weigthed by the ratio between the used
   // value of Rb and the theoretical value
-  Ra := (R[1,1] + R[3,3] - 2*R[1,3])*Rb_internal/Rb_multipole;
+  Ra := 0.25*(R[1,1] + R[2,2] + R[3,3] + R[4,4] - 2*R[1,2] - 2*R[3,4])*Rb_internal/Rb_multipole;
 
   // ------ Calculation according to Bauer et al. (2010)
   Rg := (4*Rb_internal - RCondPipe - RConv)/hSeg;
-  Rar1 := ((2 + sqrt(2))*Rg*hSeg*(Ra - RCondPipe)/(Rg*hSeg + Ra - RCondPipe))/hSeg;
+  Rar1 := ((2 + sqrt(2))*Rg*hSeg*(Ra - RCondPipe - RConv)/(Rg*hSeg + Ra - RCondPipe - RConv))/hSeg;
   Rar2 := sqrt(2)*Rar1;
 
   // If any of the internal delta-circuit resistances is negative, then
@@ -117,6 +122,15 @@ It also computes the fluid-to-ground thermal resistance <i>R<sub>b</sub></i>
 and the grout-to-grout thermal resistance <i>R<sub>a</sub></i>
 as defined by Claesson and Hellstrom (2011) using the multipole method.
 </p>
+<p>
+The short-circuit resistance <i>R<sub>a</sub></i> is the thermal resistance
+between the downward pipes 1, 3 and the upward pipes 2, 4 for zero net heat flow
+to the borehole wall, as required by Eq. (37) of Bauer et al. (2011), in which
+the pipe resistance is subtracted once because two pipes are in parallel. With
+the multipole resistance matrix <i>R&#770;</i> of Claesson and Hellstr&ouml;m
+(2011), Eq. (47), and by symmetry, <i>R<sub>a</sub> = (R&#770;<sub>11</sub> +
+R&#770;<sub>22</sub> &minus; 2 R&#770;<sub>12</sub>)/2</i>.
+</p>
 
 <h4>References</h4>
 <p>J. Claesson and G. Hellstrom.
@@ -128,7 +142,14 @@ HVAC&amp;R Research,
 <i>Thermal resistance and capacity models for borehole heat exchangers</i>.
 International Journal of Energy Research, 35:312&ndash;320, 2011.</p>
 </html>", revisions="<html>
-<ul>
+<li>
+November 15, 2026, by Michael Wetter:<br/>
+Corrected the short-circuit resistance <code>Ra</code>, which is now the resistance
+between the downward pipes 1, 3 and the upward pipes 2, 4, as required by Eq. (37)
+of Bauer et al. (2011). Previously, the resistance between pipes 1 and 3 was used.
+Subtracted <code>RConv</code> in <code>Rar1</code> as in Eq. (37).<br/>
+This is for <a href=\"https://github.com/ibpsa/modelica-ibpsa/issues/2208\">IBPSA, #2208</a>.
+</li>
 <li>
 July 9, 2025, by Jianjun Hu:<br/>
 Added missing value assignment.<br/>
