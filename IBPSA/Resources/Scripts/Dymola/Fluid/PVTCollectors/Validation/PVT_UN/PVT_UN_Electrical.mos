@@ -1,4 +1,4 @@
-﻿removePlots();
+removePlots();
 simulateModel("IBPSA.Fluid.PVTCollectors.Validation.PVT_UN.PVT_UN_Electrical", tolerance=1e-6, startTime = 16502400, stopTime = 17107195, method = "dassl", resultFile = "PVT_UN_Electrical");
 createPlot(id = 11,
  position = {0, 0, 1000, 500},

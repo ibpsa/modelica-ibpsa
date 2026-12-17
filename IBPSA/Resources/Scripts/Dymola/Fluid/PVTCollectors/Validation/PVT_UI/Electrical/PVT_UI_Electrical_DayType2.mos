@@ -1,4 +1,4 @@
-﻿removePlots();
+removePlots();
 simulateModel("IBPSA.Fluid.PVTCollectors.Validation.PVT_UI.Electrical.PVT_UI_Electrical_DayType2", tolerance=1e-6, startTime = 17228280, stopTime = 17270040, method = "Cvode", resultFile = "PVT_UI_Electrical_DayType2");
 createPlot(id = 11,
  position = {0, 0, 1000, 500},
