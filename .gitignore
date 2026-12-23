@@ -41,3 +41,4 @@ simulator*.log
 comparison*.log
 unitTests*.log
 funnel_comp
+.venv/
