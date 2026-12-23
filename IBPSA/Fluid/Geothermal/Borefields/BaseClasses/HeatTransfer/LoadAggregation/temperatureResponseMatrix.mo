@@ -34,7 +34,7 @@ protected
   Integer nCluUni "Number of unique borehole clusters";
 
 algorithm
-  pathSave := "tmp/temperatureResponseMatrix/" + sha + "TStep.mat";
+  pathSave := "tmp/temperatureResponseMatrix/" + sha + "gFun.mat";
 
   if forceGFunCalc or not Modelica.Utilities.Files.exist(pathSave) then
     (labels, cluSiz, nCluUni) :=
@@ -63,7 +63,7 @@ algorithm
 
     for i in 1:nTimTot loop
       TStep[i,1] := tGFun[i];
-      TStep[i,2] := gFun[i]/(2*Modelica.Constants.pi*hBor*nBor*kSoi);
+      TStep[i,2] := gFun[i];
     end for;
 
     //creation of a temporary folder in the simulation folder
@@ -72,16 +72,19 @@ algorithm
 
     writegFun := Modelica.Utilities.Streams.writeRealMatrix(
       fileName=pathSave,
-      matrixName="TStep",
+      matrixName="gFun",
       matrix=TStep,
       append=false);
   end if;
 
   TStep := Modelica.Utilities.Streams.readRealMatrix(
     fileName=pathSave,
-    matrixName="TStep",
+    matrixName="gFun",
     nrow=nTimTot,
     ncol=2);
+  for i in 1:nTimTot loop
+    TStep[i,2] := TStep[i,2]/(2*Modelica.Constants.pi*hBor*nBor*kSoi);
+  end for;
 
   annotation (Documentation(info="<html>
 <p>
@@ -94,7 +97,11 @@ the thermal response will be calculated and written as a
 <code>.mat</code> file. Otherwise, the
 thermal response will simply be read from the
 <code>.mat</code> file. In the <code>.mat</code> file, the data
-is saved in a matrix with the name <code>TStep</code>, where the first column is
+is saved in a matrix with the name <code>gFun</code>, where the first column is
+the time (in seconds) and the second column is the g-function. After reading, it is
+divided by <i>2 &pi; H n<sub>Bor</sub> k<sub>soi</sub></i> to obtain the temperature
+step response, with <code>H</code> being the borehole length, <i>n<sub>Bor</sub></i>
+the number of boreholes and <i>k<sub>soi</sub></i> the thermal conductivity of the soil.
 the time (in seconds) and the second column is the temperature step response,
 which is the g-function divided by <i>2 &pi; H k<sub>soi</sub></i>, with
 <code>H</code> being the borehole length and <i>k<sub>soi</sub></i> being the thermal
@@ -102,6 +109,12 @@ conductivity of the soil.
 </p>
 </html>", revisions="<html>
 <ul>
+<li>
+November 15, 2026, by Michael Wetter:<br/>
+Included soil thermal conductivity <code>kSoi</code> in the cached matrix hash key so cached step responses are invalidated when <code>kSoi</code> changes at constant <code>aSoi</code>.<br/>
+This is for
+<a href=\"https://github.com/ibpsa/modelica-ibpsa/issues/2208\">IBPSA, #2208</a>.
+</li>
 <li>
 March 20, 2026, by Michael Wetter:<br/>
 Corrected type declaration of g-function.<br/>
