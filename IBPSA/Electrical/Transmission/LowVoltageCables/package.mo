@@ -7,17 +7,23 @@ annotation (Documentation(info="<html>
 This package contains records of physical properties for low
 voltage commercial cables. New cables can be added by extending the
 base record
-<a href=\"modelia://IBPSA.Electrical.Transmission.LowVoltageCables.Generic\">
+<a href=\"modelica://IBPSA.Electrical.Transmission.LowVoltageCables.Generic\">
 IBPSA.Electrical.Transmission.LowVoltageCables.Generic</a>.
 </p>
 <p>
 For low voltage cables, only the characteristic resistance and reactance are
-specified. See <a href=\"modelia://IBPSA.Electrical.Transmission.Base.BaseCable\">
-IBPSA.Electrical.Transmission.Base.BaseCable</a> for a comprehensive list of
+specified. See <a href=\"modelica://IBPSA.Electrical.Transmission.BaseClasses.BaseCable\">
+IBPSA.Electrical.Transmission.BaseClasses.BaseCable</a> for a comprehensive list of
 parameters that can be specified for a cable.
 </p>
 </html>", revisions="<html>
 <ul>
+<li>
+December 9, 2026, by Michael Wetter:<br/>
+Corrected broken <code>modelica://</code> hyperlinks.<br/>
+This is for
+<a href=\"https://github.com/lbl-srg/modelica-buildings/issues/4960\">Buildings, #4960</a>.
+</li>
 <li>
 June 3, 2014, by Marco Bonvini:<br/>
 Added User's guide.
