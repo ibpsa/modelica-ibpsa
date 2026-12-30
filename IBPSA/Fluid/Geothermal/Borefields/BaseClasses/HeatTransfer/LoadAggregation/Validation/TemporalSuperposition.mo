@@ -4,7 +4,7 @@ model TemporalSuperposition "This validation case applies temporal superposition
 
   parameter Modelica.Units.SI.TemperatureDifference supPos=
       IBPSA.Fluid.Geothermal.Borefields.BaseClasses.HeatTransfer.LoadAggregation.temporalSuperposition(
-      i=6,
+      i=5,
       QAgg_flow={2,1e6,3,1e6,1e6},
       kappa={0.4,0,0.2,1,0},
       curCel=3) "Temporal superposition";
@@ -25,6 +25,12 @@ the large load in the <code>QAgg_flow</code> vector mustn't affect the final res
 </p>
 </html>", revisions="<html>
 <ul>
+<li>
+December 30, 2026, by Martin Sj&ouml;lund:<br/>
+Corrected the number of aggregation cells to the size of the vectors.<br/>
+This is for
+<a href=\"https://github.com/ibpsa/modelica-ibpsa/issues/2238\">#2238</a>.
+</li>
 <li>
 July 18, 2018, by Alex Laferri&egrave;re:<br/>
 First implementation.
